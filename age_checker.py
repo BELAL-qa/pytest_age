@@ -4,5 +4,5 @@ def age_checker(age):
         return 'Valid'
      else :
         return "Unvalid"
-    except:
+    except TypeError:
        return "Unvalid , please enter a number"
