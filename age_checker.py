@@ -1,6 +1,8 @@
 def age_checker(age):
-    if age >= 18 and age <=60:
+    try:
+     if age >= 18 and age <=60:
         return 'Valid'
-    else :
+     else :
         return "Unvalid"
-   
+    except:
+       return "Unvalid , please enter a number"
